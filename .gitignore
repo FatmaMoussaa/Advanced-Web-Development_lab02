@@ -1,0 +1,8 @@
+.idea/
+*.iml
+out/
+.smarttomcat/
+lib/*.jar
+StudentWeb/WEB-INF/lib/*.jar
+Thumbs.db
+Desktop.ini
